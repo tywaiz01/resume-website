@@ -1,0 +1,367 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Resume Builder - Sign Up</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    <body class="bg-gray-100 font-sans antialiased flex items-center justify-center min-h-screen">
+        <div class="bg-white p-8 rounded shadow-md w-full max-w-md">
+            <h2 class="text-2xl font-bold mb-6 text-center">Sign Up</h2>
+            <form id="signupForm">
+                <div class="mb-4">
+                    <label for="email" class="block text-gray-700 mb-2">Email</label>
+                    <input type="email" id="email" class="w-full px-4 py-2 border rounded focus:outline-none focus:border-blue-600" required>
+                </div>
+                <div class="mb-4">
+                    <label for="password" class="block text-gray-700 mb-2">Password</label>
+                    <input type="password" id="password" class="w-full px-4 py-2 border rounded focus:outline-none focus:border-blue-600" required>
+                </div>
+                <div class="mb-6">
+                    <label for="confirmPassword" class="block text-gray-700 mb-2">Confirm Password</label>
+                    <input type="password" id="confirmPassword" class="w-full px-4 py-2 border rounded focus:outline-none focus:border-blue-600" required>
+                </div>
+                <button type="submit" class="w-full bg-blue-600 text-white py-2 rounded font-semibold hover:bg-blue-700">Sign Up</button>
+            </form>
+            <p class="mt-4 text-center">Already have an account? <a href="signin.html" class="text-blue-600 hover:underline">Sign In</a></p>
+        </div>
+
+        <script>
+            document.getElementById('signupForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                const password = document.getElementById('password').value;
+                const confirmPassword = document.getElementById('confirmPassword').value;
+                if (password !== confirmPassword) {
+                    alert('Passwords do not match!');
+                    return;
+                }
+                // Simulate signup (no backend)
+                localStorage.setItem('loggedIn', 'true');
+                window.location.href = 'dashboard.html';
+            });
+        </script>
+    </body>
+    </html>
+
+
+
+
+
+
+
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Resume Builder - Sign In</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    <body class="bg-gray-100 font-sans antialiased flex items-center justify-center min-h-screen">
+        <div class="bg-white p-8 rounded shadow-md w-full max-w-md">
+            <h2 class="text-2xl font-bold mb-6 text-center">Sign In</h2>
+            <form id="signinForm">
+                <div class="mb-4">
+                    <label for="email" class="block text-gray-700 mb-2">Email</label>
+                    <input type="email" id="email" class="w-full px-4 py-2 border rounded focus:outline-none focus:border-blue-600" required>
+                </div>
+                <div class="mb-6">
+                    <label for="password" class="block text-gray-700 mb-2">Password</label>
+                    <input type="password" id="password" class="w-full px-4 py-2 border rounded focus:outline-none focus:border-blue-600" required>
+                </div>
+                <button type="submit" class="w-full bg-blue-600 text-white py-2 rounded font-semibold hover:bg-blue-700">Sign In</button>
+            </form>
+            <p class="mt-4 text-center">Don't have an account? <a href="signup.html" class="text-blue-600 hover:underline">Sign Up</a></p>
+        </div>
+
+        <script>
+            document.getElementById('signinForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                // Simulate login (no backend)
+                localStorage.setItem('loggedIn', 'true');
+                window.location.href = 'dashboard.html';
+            });
+        </script>
+    </body>
+    </html>
+
+
+
+
+
+
+
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Resume Builder - Sign In</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    <body class="bg-gray-100 font-sans antialiased flex items-center justify-center min-h-screen">
+        <div class="bg-white p-8 rounded shadow-md w-full max-w-md">
+            <h2 class="text-2xl font-bold mb-6 text-center">Sign In</h2>
+            <form id="signinForm">
+                <div class="mb-4">
+                    <label for="email" class="block text-gray-700 mb-2">Email</label>
+                    <input type="email" id="email" class="w-full px-4 py-2 border rounded focus:outline-none focus:border-blue-600" required>
+                </div>
+                <div class="mb-6">
+                    <label for="password" class="block text-gray-700 mb-2">Password</label>
+                    <input type="password" id="password" class="w-full px-4 py-2 border rounded focus:outline-none focus:border-blue-600" required>
+                </div>
+                <button type="submit" class="w-full bg-blue-600 text-white py-2 rounded font-semibold hover:bg-blue-700">Sign In</button>
+            </form>
+            <p class="mt-4 text-center">Don't have an account? <a href="signup.html" class="text-blue-600 hover:underline">Sign Up</a></p>
+        </div>
+
+        <script>
+            document.getElementById('signinForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                // Simulate login (no backend)
+                localStorage.setItem('loggedIn', 'true');
+                window.location.href = 'dashboard.html';
+            });
+        </script>
+    </body>
+    </html>
+
+
+
+
+
+
+
+
+
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Resume Builder - Dashboard</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    <body class="bg-gray-100 font-sans antialiased">
+        <!-- Check login -->
+        <script>
+            if (localStorage.getItem('loggedIn') !== 'true') {
+                window.location.href = 'signin.html';
+            }
+        </script>
+
+        <!-- Navbar -->
+        <nav class="bg-white shadow-md">
+            <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+                <h1 class="text-2xl font-bold text-gray-800">Resume Builder</h1>
+                <button id="logout" class="text-blue-600 hover:text-blue-800">Logout</button>
+            </div>
+        </nav>
+
+        <!-- Sidebar and Content -->
+        <div class="flex">
+            <!-- Sidebar -->
+            <aside class="bg-gray-800 text-white w-64 min-h-screen p-4">
+                <ul>
+                    <li class="mb-4"><a href="#dashboard" class="hover:text-gray-300">Dashboard</a></li>
+                    <li class="mb-4"><a href="#builder" class="hover:text-gray-300">Resume Builder</a></li>
+                    <li class="mb-4"><a href="#my-resumes" class="hover:text-gray-300">My Resumes</a></li>
+                    <li class="mb-4"><a href="#profile" class="hover:text-gray-300">Profile</a></li>
+                </ul>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="flex-1 p-8">
+                <!-- Dashboard Section -->
+                <section id="dashboard" class="mb-12">
+                    <h2 class="text-3xl font-bold mb-6">Welcome to Your Dashboard</h2>
+                    <p class="text-gray-600 mb-4">Quick actions:</p>
+                    <button id="newResume" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 mr-4">Create New Resume</button>
+                    <button class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700">View Resumes</button>
+                </section>
+
+                <!-- Resume Builder Section -->
+                <section id="builder" class="hidden mb-12">
+                    <h2 class="text-3xl font-bold mb-6">Resume Builder</h2>
+                    <form id="resumeForm">
+                        <!-- Personal Info -->
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold mb-4">Personal Information</h3>
+                            <input type="text" placeholder="Full Name" class="w-full px-4 py-2 border rounded mb-2" id="name">
+                            <input type="email" placeholder="Email" class="w-full px-4 py-2 border rounded mb-2" id="email">
+                            <input type="tel" placeholder="Phone" class="w-full px-4 py-2 border rounded mb-2" id="phone">
+                        </div>
+
+                        <!-- Experience -->
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold mb-4">Experience</h3>
+                            <div id="experienceEntries"></div>
+                            <button type="button" id="addExperience" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Add Experience</button>
+                        </div>
+
+                        <!-- Education -->
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold mb-4">Education</h3>
+                            <div id="educationEntries"></div>
+                            <button type="button" id="addEducation" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Add Education</button>
+                        </div>
+
+                        <!-- Skills -->
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold mb-4">Skills</h3>
+                            <textarea placeholder="List skills separated by commas" class="w-full px-4 py-2 border rounded" id="skills"></textarea>
+                        </div>
+
+                        <button type="submit" class="bg-green-600 text-white px-6 py-3 rounded font-semibold hover:bg-green-700">Save & Preview</button>
+                    </form>
+                </section>
+
+                <!-- Preview Section -->
+                <section id="preview" class="hidden mt-8">
+                    <h2 class="text-3xl font-bold mb-6">Resume Preview</h2>
+                    <div id="resumePreview" class="bg-white p-8 rounded shadow-md"></div>
+                </section>
+
+                <!-- My Resumes Section (Mock) -->
+                <section id="my-resumes" class="hidden mb-12">
+                    <h2 class="text-3xl font-bold mb-6">My Resumes</h2>
+                    <ul class="list-disc pl-6">
+                        <li>Resume 1 - <a href="#" class="text-blue-600">Edit</a> | <a href="#" class="text-blue-600">Download</a></li>
+                        <li>Resume 2 - <a href="#" class="text-blue-600">Edit</a> | <a href="#" class="text-blue-600">Download</a></li>
+                    </ul>
+                </section>
+
+                <!-- Profile Section (Mock) -->
+                <section id="profile" class="hidden mb-12">
+                    <h2 class="text-3xl font-bold mb-6">Profile</h2>
+                    <form>
+                        <div class="mb-4">
+                            <label for="profileEmail" class="block text-gray-700 mb-2">Email</label>
+                            <input type="email" id="profileEmail" class="w-full px-4 py-2 border rounded" value="user@example.com" disabled>
+                        </div>
+                        <button type="button" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Update Profile</button>
+                    </form>
+                </section>
+            </main>
+        </div>
+
+        <script>
+            // Logout
+            document.getElementById('logout').addEventListener('click', function() {
+                localStorage.removeItem('loggedIn');
+                window.location.href = 'index.html';
+            });
+
+            // Navigation (show/hide sections)
+            const sections = document.querySelectorAll('main > section');
+            document.querySelectorAll('aside a').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    sections.forEach(sec => sec.classList.add('hidden'));
+                    document.querySelector(this.getAttribute('href')).classList.remove('hidden');
+                });
+            });
+
+            // Show dashboard by default
+            document.getElementById('dashboard').classList.remove('hidden');
+
+            // New Resume Button
+            document.getElementById('newResume').addEventListener('click', function() {
+                sections.forEach(sec => sec.classList.add('hidden'));
+                document.getElementById('builder').classList.remove('hidden');
+            });
+
+            // Dynamic Fields
+            let expCount = 0;
+            document.getElementById('addExperience').addEventListener('click', function() {
+                expCount++;
+                const entry = document.createElement('div');
+                entry.classList.add('mb-4');
+                entry.innerHTML = `
+                    <input type="text" placeholder="Job Title" class="w-full px-4 py-2 border rounded mb-2" id="expTitle${expCount}">
+                    <input type="text" placeholder="Company" class="w-full px-4 py-2 border rounded mb-2" id="expCompany${expCount}">
+                    <input type="text" placeholder="Dates (e.g., 2020-2023)" class="w-full px-4 py-2 border rounded mb-2" id="expDates${expCount}">
+                    <textarea placeholder="Description" class="w-full px-4 py-2 border rounded" id="expDesc${expCount}"></textarea>
+                `;
+                document.getElementById('experienceEntries').appendChild(entry);
+            });
+
+            let eduCount = 0;
+            document.getElementById('addEducation').addEventListener('click', function() {
+                eduCount++;
+                const entry = document.createElement('div');
+                entry.classList.add('mb-4');
+                entry.innerHTML = `
+                    <input type="text" placeholder="Degree" class="w-full px-4 py-2 border rounded mb-2" id="eduDegree${eduCount}">
+                    <input type="text" placeholder="Institution" class="w-full px-4 py-2 border rounded mb-2" id="eduInst${eduCount}">
+                    <input type="text" placeholder="Dates (e.g., 2016-2020)" class="w-full px-4 py-2 border rounded mb-2" id="eduDates${eduCount}">
+                `;
+                document.getElementById('educationEntries').appendChild(entry);
+            });
+
+            // Form Submit and Preview
+            document.getElementById('resumeForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                const data = {
+                    name: document.getElementById('name').value,
+                    email: document.getElementById('email').value,
+                    phone: document.getElementById('phone').value,
+                    skills: document.getElementById('skills').value.split(',').map(s => s.trim()),
+                    experiences: [],
+                    educations: []
+                };
+
+                for (let i = 1; i <= expCount; i++) {
+                    data.experiences.push({
+                        title: document.getElementById(`expTitle${i}`).value,
+                        company: document.getElementById(`expCompany${i}`).value,
+                        dates: document.getElementById(`expDates${i}`).value,
+                        desc: document.getElementById(`expDesc${i}`).value
+                    });
+                }
+
+                for (let i = 1; i <= eduCount; i++) {
+                    data.educations.push({
+                        degree: document.getElementById(`eduDegree${i}`).value,
+                        inst: document.getElementById(`eduInst${i}`).value,
+                        dates: document.getElementById(`eduDates${i}`).value
+                    });
+                }
+
+                // Save to localStorage (mock)
+                localStorage.setItem('resumeData', JSON.stringify(data));
+
+                // Generate Preview
+                const preview = document.getElementById('resumePreview');
+                preview.innerHTML = `
+                    <h3 class="text-2xl font-bold mb-2">${data.name}</h3>
+                    <p>${data.email} | ${data.phone}</p>
+                    <hr class="my-4">
+                    <h4 class="text-xl font-semibold mb-2">Experience</h4>
+                    ${data.experiences.map(exp => `
+                        <div class="mb-4">
+                            <p class="font-bold">${exp.title} at ${exp.company} (${exp.dates})</p>
+                            <p>${exp.desc}</p>
+                        </div>
+                    `).join('')}
+                    <h4 class="text-xl font-semibold mb-2">Education</h4>
+                    ${data.educations.map(edu => `
+                        <p class="mb-2">${edu.degree} from ${edu.inst} (${edu.dates})</p>
+                    `).join('')}
+                    <h4 class="text-xl font-semibold mb-2">Skills</h4>
+                    <ul class="list-disc pl-6">
+                        ${data.skills.map(skill => `<li>${skill}</li>`).join('')}
+                    </ul>
+                `;
+
+                document.getElementById('builder').classList.add('hidden');
+                document.getElementById('preview').classList.remove('hidden');
+            });
+        </script>
+    </body>
+    </html>

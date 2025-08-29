@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Clone</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            netflix: '#e50914',
+            netflixDark: '#b20710',
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-black text-white min-h-screen font-sans">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 right-0 bg-black/80 z-20 py-4 px-8 flex justify-between items-center">
+    <h1 class="text-3xl font-bold text-netflix">Netflix</h1>
+    <div class="flex gap-4">
+      <button id="to-signin-nav" class="bg-netflix text-white px-4 py-2 rounded font-bold hover:bg-netflixDark hidden">Sign In</button>
+      <button id="to-signup-nav" class="bg-white text-black px-4 py-2 rounded font-bold hover:bg-gray-200 hidden">Get Started</button>
+    </div>
+  </nav>
+
+  <!-- Home Page Section -->
+  <section id="home" class="pt-20">
+    <!-- Hero Section -->
+    <div class="relative min-h-screen">
+      <div class="absolute inset-0">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Hero Background" class="w-full h-full object-cover opacity-50">
+        <div class="absolute inset-0 bg-gradient-to-b from-black/70 to-black/30"></div>
+      </div>
+      <div class="relative z-10 flex flex-col items-center justify-center min-h-screen text-center px-4">
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold mb-6">Unlimited movies, TV shows, and more</h1>
+        <p class="text-lg sm:text-xl md:text-2xl mb-8 max-w-2xl">Watch anywhere. Cancel anytime.</p>
+        <p class="text-md mb-4">Ready to watch? Enter your email to create or restart your membership.</p>
+        <form class="flex flex-col sm:flex-row gap-4 max-w-lg w-full">
+          <input type="email" placeholder="Email address" class="flex-1 p-3 bg-gray-800 border border-gray-700 rounded focus:outline-none focus:border-netflix">
+          <button type="submit" class="bg-netflix text-white px-6 py-3 rounded font-bold hover:bg-netflixDark">Get Started ></button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Feature Sections -->
+    <div class="border-t border-gray-700">
+      <div class="max-w-6xl mx-auto py-16 px-8 flex flex-col md:flex-row items-center gap-8">
+        <div class="flex-1">
+          <h2 class="text-3xl sm:text-4xl font-bold mb-4">Enjoy on your TV</h2>
+          <p class="text-xl">Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players, and more.</p>
+        </div>
+        <div class="flex-1">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="TV" class="rounded-lg">
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-700">
+      <div class="max-w-6xl mx-auto py-16 px-8 flex flex-col md:flex-row-reverse items-center gap-8">
+        <div class="flex-1">
+          <h2 class="text-3xl sm:text-4xl font-bold mb-4">Download your shows to watch offline</h2>
+          <p class="text-xl">Save your favorites easily and always have something to watch.</p>
+        </div>
+        <div class="flex-1">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Download" class="rounded-lg">
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-700">
+      <div class="max-w-6xl mx-auto py-16 px-8 flex flex-col md:flex-row items-center gap-8">
+        <div class="flex-1">
+          <h2 class="text-3xl sm:text-4xl font-bold mb-4">Watch everywhere</h2>
+          <p class="text-xl">Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+        </div>
+        <div class="flex-1">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Devices" class="rounded-lg">
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-700">
+      <div class="max-w-6xl mx-auto py-16 px-8 flex flex-col md:flex-row-reverse items-center gap-8">
+        <div class="flex-1">
+          <h2 class="text-3xl sm:text-4xl font-bold mb-4">Create profiles for kids</h2>
+          <p class="text-xl">Send kids on adventures with their favorite characters in a space made just for them—free with your membership.</p>
+        </div>
+        <div class="flex-1">
+          <img src="https://images.unsplash.com/photo-1534972195531-d756b9bfa9f2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Kids" class="rounded-lg">
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="border-t border-gray-700 py-16 px-8">
+      <h2 class="text-3xl sm:text-4xl font-bold text-center mb-8">Frequently Asked Questions</h2>
+      <div class="max-w-4xl mx-auto space-y-4">
+        <details class="bg-gray-800 p-4 rounded">
+          <summary class="font-bold text-xl cursor-pointer">What is Netflix?</summary>
+          <p class="mt-2">Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices.</p>
+        </details>
+        <details class="bg-gray-800 p-4 rounded">
+          <summary class="font-bold text-xl cursor-pointer">How much does Netflix cost?</summary>
+          <p class="mt-2">Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from $6.99 to $22.99 a month. No extra costs, no contracts.</p>
+        </details>
+        <!-- Add more FAQs as needed -->
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-700 py-8 px-8 text-gray-400">
+      <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4">
+        <a href="#" class="hover:underline">Audio Description</a>
+        <a href="#" class="hover:underline">Help Center</a>
+        <a href="#" class="hover:underline">Gift Cards</a>
+        <a href="#" class="hover:underline">Media Center</a>
+        <a href="#" class="hover:underline">Investor Relations</a>
+        <a href="#" class="hover:underline">Jobs</a>
+        <a href="#" class="hover:underline">Terms of Use</a>
+        <a href="#" class="hover:underline">Privacy</a>
+        <a href="#" class="hover:underline">Legal Notices</a>
+        <a href="#" class="hover:underline">Cookie Preferences</a>
+        <a href="#" class="hover:underline">Corporate Information</a>
+        <a href="#" class="hover:underline">Contact Us</a>
+      </div>
+      <p class="text-center mt-8">© 1997-2025 Netflix, Inc.</p>
+    </footer>
+  </section>
+
+  <!-- Sign In Section -->
+  <section id="signin" class="flex items-center justify-center min-h-screen hidden pt-20">
+    <div class="bg-gray-900 p-8 rounded-lg shadow-lg w-full max-w-md">
+      <h2 class="text-3xl font-bold mb-6 text-center">Sign In</h2>
+      <form id="signin-form">
+        <div class="mb-4">
+          <label for="signin-email" class="block text-sm mb-2">Email</label>
+          <input type="email" id="signin-email" class="w-full p-3 bg-gray-800 border border-gray-700 rounded focus:outline-none focus:border-netflix" required>
+        </div>
+        <div class="mb-6">
+          <label for="signin-password" class="block text-sm mb-2">Password</label>
+          <input type="password" id="signin-password" class="w-full p-3 bg-gray-800 border border-gray-700 rounded focus:outline-none focus:border-netflix" required>
+        </div>
+        <button type="submit" class="w-full bg-netflix text-white p-3 rounded font-bold hover:bg-netflixDark">Sign In</button>
+      </form>
+      <p id="signin-error" class="text-red-500 mt-4 text-center hidden"></p>
+      <p class="text-center mt-4">New to Netflix? <a href="#" id="to-signup" class="text-netflix hover:underline">Sign up now</a></p>
+    </div>
+  </section>
+
+  <!-- Sign Up Section -->
+  <section id="signup" class="flex items-center justify-center min-h-screen hidden pt-20">
+    <div class="bg-gray-900 p-8 rounded-lg shadow-lg w-full max-w-md">
+      <h2 class="text-3xl font-bold mb-6 text-center">Sign Up</h2>
+      <form id="signup-form">
+        <div class="mb-4">
+          <label for="signup-email" class="block text-sm mb-2">Email</label>
+          <input type="email" id="signup-email" class="w-full p-3 bg-gray-800 border border-gray-700 rounded focus:outline-none focus:border-netflix" required>
+        </div>
+        <div class="mb-6">
+          <label for="signup-password" class="block text-sm mb-2">Password</label>
+          <input type="password" id="signup-password" class="w-full p-3 bg-gray-800 border border-gray-700 rounded focus:outline-none focus:border-netflix" required>
+        </div>
+        <button type="submit" class="w-full bg-netflix text-white p-3 rounded font-bold hover:bg-netflixDark">Sign Up</button>
+      </form>
+      <p id="signup-error" class="text-red-500 mt-4 text-center hidden"></p>
+      <p class="text-center mt-4">Already have an account? <a href="#" id="to-signin" class="text-netflix hover:underline">Sign in</a></p>
+    </div>
+  </section>
+
+  <!-- Main Movies Section -->
+  <section id="main" class="p-8 pt-20 hidden">
+    <header class="flex justify-between items-center mb-8">
+      <h1 class="text-4xl font-bold">My Netflix</h1>
+      <button id="logout" class="bg-netflix text-white px-4 py-2 rounded font-bold hover:bg-netflixDark">Logout</button>
+    </header>
+    <div id="movies-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6"></div>
+  </section>
+
+  <script>
+    // Utility functions for local storage
+    const getUsers = () => JSON.parse(localStorage.getItem('users')) || [];
+    const saveUsers = (users) => localStorage.setItem('users', JSON.stringify(users));
+    const setLoggedIn = (email) => localStorage.setItem('loggedIn', email);
+    const getLoggedIn = () => localStorage.getItem('loggedIn');
+    const logout = () => localStorage.removeItem('loggedIn');
+
+    // Reusable function to show/hide sections
+    const showSection = (sectionId) => {
+      document.querySelectorAll('section').forEach(sec => sec.classList.add('hidden'));
+      document.getElementById(sectionId).classList.remove('hidden');
+      // Show/hide nav buttons based on section
+      const signinNav = document.getElementById('to-signin-nav');
+      const signupNav = document.getElementById('to-signup-nav');
+      if (sectionId === 'home') {
+        signinNav.classList.remove('hidden');
+        signupNav.classList.remove('hidden');
+      } else {
+        signinNav.classList.add('hidden');
+        signupNav.classList.add('hidden');
+      }
+    };
+
+    // Reusable function to show error message
+    const showError = (elementId, message) => {
+      const errorEl = document.getElementById(elementId);
+      errorEl.textContent = message;
+      errorEl.classList.remove('hidden');
+      setTimeout(() => errorEl.classList.add('hidden'), 5000);
+    };
+
+    // Generate 100 dummy movies using some real titles from search, but extend to 100
+    const moviesData = [
+      { title: 'The Godfather', year: 1972, description: 'An organized crime dynasty\'s aging patriarch transfers control of his clandestine empire to his reluctant son.', poster: 'https://via.placeholder.com/200x300?text=The+Godfather' },
+      { title: 'Casablanca', year: 1942, description: 'A cynical expatriate American cafe owner struggles to decide whether or not to help his former lover and her fugitive husband escape the Nazis in French Morocco.', poster: 'https://via.placeholder.com/200x300?text=Casablanca' },
+      { title: 'L.A. Confidential', year: 1997, description: 'As corruption grows in 1950s Los Angeles, three policemen investigate a series of murders with their own brand of justice.', poster: 'https://via.placeholder.com/200x300?text=L.A.+Confidential' },
+      { title: 'Seven Samurai', year: 1954, description: 'Farmers from a village exploited by bandits hire a veteran samurai for protection, who gathers six other samurai to join him.', poster: 'https://via.placeholder.com/200x300?text=Seven+Samurai' },
+      { title: 'Parasite', year: 2019, description: 'Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.', poster: 'https://via.placeholder.com/200x300?text=Parasite' },
+      // Add more real ones from tool output
+      { title: 'Schindler\'s List', year: 1993, description: 'In German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce after witnessing their persecution by the Nazis.', poster: 'https://via.placeholder.com/200x300?text=Schindler%27s+List' },
+      { title: 'Top Gun: Maverick', year: 2022, description: 'After thirty years, Maverick is still pushing the envelope as a top naval aviator, but must confront ghosts of his past when he leads TOP GUN\'s elite graduates on a mission that demands the ultimate sacrifice from those chosen to fly it.', poster: 'https://via.placeholder.com/200x300?text=Top+Gun:+Maverick' },
+      { title: 'Chinatown', year: 1974, description: 'A private detective hired to expose an adulterer in 1930s Los Angeles finds himself caught up in a web of deceit, corruption, and murder.', poster: 'https://via.placeholder.com/200x300?text=Chinatown' },
+      { title: 'On the Waterfront', year: 1954, description: 'An ex-prize fighter turned New Jersey longshoreman struggles to stand up to his corrupt union bosses, including his older brother, as he starts to connect with the grieving sister of one of the syndicate\'s victims.', poster: 'https://via.placeholder.com/200x300?text=On+the+Waterfront' },
+      { title: 'Toy Story 2', year: 1999, description: 'When Woody is stolen by a toy collector, Buzz and his friends set out on a rescue mission to save Woody before he becomes a museum toy exhibit with his roundup gang Jessie, Prospector, and Bullseye.', poster: 'https://via.placeholder.com/200x300?text=Toy+Story+2' },
+      { title: 'Rear Window', year: 1954, description: 'A photographer in a wheelchair spies on his neighbors from his Greenwich Village courtyard apartment window, and becomes convinced one of them has committed murder, despite the skepticism of his fashion-model girlfriend.', poster: 'https://via.placeholder.com/200x300?text=Rear+Window' },
+      { title: 'The Battle of Algiers', year: 1966, description: 'In the 1950s, fear and violence escalate as the people of Algiers fight for independence from the French government.', poster: 'https://via.placeholder.com/200x300?text=The+Battle+of+Algiers' },
+      { title: 'Modern Times', year: 1936, description: 'The Tramp struggles to live in modern industrial society with the help of a young homeless woman.', poster: 'https://via.placeholder.com/200x300?text=Modern+Times' },
+      // Extend to 100 with dummies
+      ...Array.from({ length: 87 }, (_, i) => ({
+        id: i + 14,
+        title: `Movie ${i + 14}`,
+        description: `Description for Movie ${i + 14}. This is a placeholder for a great film.`,
+        poster: `https://via.placeholder.com/200x300?text=Movie+${i + 14}`,
+        video: `https://example.com/movie${i + 14}.mp4`
+      }))
+    ];
+
+    // Reusable function to render a movie card
+    const renderMovieCard = (movie) => {
+      const card = document.createElement('div');
+      card.className = 'bg-gray-800 rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition-transform duration-300';
+      card.innerHTML = `
+        <img src="${movie.poster}" alt="${movie.title}" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-bold mb-2">${movie.title} (${movie.year || ''})</h3>
+          <p class="text-sm text-gray-400 mb-4">${movie.description}</p>
+          <a href="${movie.video || 'https://example.com/download.mp4'}" download class="block w-full bg-netflix text-white text-center py-2 rounded font-bold hover:bg-netflixDark">Download</a>
+        </div>
+      `;
+      return card;
+    };
+
+    // Load movies into grid
+    const loadMovies = () => {
+      const grid = document.getElementById('movies-grid');
+      grid.innerHTML = '';
+      const fragment = document.createDocumentFragment();
+      moviesData.forEach((movie, index) => {
+        movie.id = movie.id || index + 1;
+        movie.video = movie.video || 'https://example.com/movie.mp4';
+        fragment.appendChild(renderMovieCard(movie));
+      });
+      grid.appendChild(fragment);
+    };
+
+    // Event listeners
+    document.addEventListener('DOMContentLoaded', () => {
+      const loggedIn = getLoggedIn();
+      if (loggedIn) {
+        showSection('main');
+        loadMovies();
+      } else {
+        showSection('home');
+      }
+
+      // Nav buttons
+      document.getElementById('to-signin-nav').addEventListener('click', () => showSection('signin'));
+      document.getElementById('to-signup-nav').addEventListener('click', () => showSection('signup'));
+
+      // Switch to signup
+      document.getElementById('to-signup').addEventListener('click', (e) => {
+        e.preventDefault();
+        showSection('signup');
+      });
+
+      // Switch to signin
+      document.getElementById('to-signin').addEventListener('click', (e) => {
+        e.preventDefault();
+        showSection('signin');
+      });
+
+      // Signup form
+      document.getElementById('signup-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = document.getElementById('signup-email').value.trim();
+        const password = document.getElementById('signup-password').value.trim();
+
+        if (!email || !password) return showError('signup-error', 'Please fill in all fields.');
+
+        const users = getUsers();
+        if (users.some(user => user.email === email)) {
+          return showError('signup-error', 'Email already in use.');
+        }
+
+        users.push({ email, password });
+        saveUsers(users);
+        setLoggedIn(email);
+        showSection('main');
+        loadMovies();
+      });
+
+      // Signin form
+      document.getElementById('signin-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = document.getElementById('signin-email').value.trim();
+        const password = document.getElementById('signin-password').value.trim();
+
+        if (!email || !password) return showError('signin-error', 'Please fill in all fields.');
+
+        const users = getUsers();
+        const user = users.find(u => u.email === email && u.password === password);
+        if (!user) {
+          return showError('signin-error', 'Invalid email or password.');
+        }
+
+        setLoggedIn(email);
+        showSection('main');
+        loadMovies();
+      });
+
+      // Logout
+      document.getElementById('logout').addEventListener('click', () => {
+        logout();
+        showSection('home');
+      });
+
+      // Home get started form (dummy, redirects to signup)
+      const homeForm = document.querySelector('#home form');
+      homeForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        showSection('signup');
+      });
+    });
+  </script>
+
+</body>
+</html>
